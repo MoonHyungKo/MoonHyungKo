@@ -21,7 +21,7 @@ A multi-agent AI war room in a single static web page: a lead agent plans the wo
 
 ### 🐾 [Turnletter](https://github.com/MoonHyungKo/turnletter) · [Live](https://moonhyungko.github.io/turnletter/)
 
-A medication log a whole family shares for a pet that takes daily medicine — so the next person to give a dose first sees who gave the last one, and when.
+The live page for Turnletter, a medication log a whole family shares for a pet that takes daily medicine — so the next person to give a dose first sees who gave the last one, and when.
 
 ### 🧾 [Year-end Tax Calculator](https://github.com/MoonHyungKo/yearend-tax-calculator) · [Live](https://moonhyungko.github.io/yearend-tax-calculator/)
 
