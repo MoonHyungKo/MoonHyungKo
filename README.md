@@ -29,6 +29,16 @@ A free Korean year-end tax deduction calculator — card spending, pension/IRP, 
 
 ---
 
+## AI skills I built for release reviews
+
+These are three checks I use when shipping small projects. I packaged each workflow as a paid agent skill on Agensi ($9.99 each, one-time purchase).
+
+| When I'm deciding… | A check you can try | What the skill gives you |
+|---|---|---|
+| Why is a button clipped on mobile? | Add both button widths and the gap, then compare that with the usable space inside the page padding. | [AI Website Rescue](https://www.agensi.io/skills/ai-website-rescue-for-mobile-calls-to-action) proposes a focused CSS fix and a client handoff. |
+| Can this Android build go to review? | Match the saved Play draft to the tested build, then check whether a fresh reviewer reached the protected screen. | [Google Play Release Evidence Audit](https://www.agensi.io/skills/google-play-release-evidence-audit) maps missing proof to a fillable retest sheet. |
+| Should we commit to this plan? | Write down the single fact that would reverse the decision. | [Agent War Room](https://www.agensi.io/skills/agent-war-room-for-plan-reviews-and-decision-logs) records the recommendation, dissent and when to revisit it. |
+
 ## Tech & Focus
 
 `Multi-Agent Workflows` · `Vanilla JS / PWA` · `AI Concept & Visual Automation`
